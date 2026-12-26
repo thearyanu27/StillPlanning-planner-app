@@ -1,10 +1,10 @@
 # Stillday
 
-**Make 2027 yours.** Stillday is a calm personal planner for daily plans, meaningful goals, and small wins.
+**Make your years yours.** Stillday is a calm personal planner for 2026 and 2027, with daily plans, meaningful goals, and small wins.
 
 ## What you can do
 
-- See the whole year in a 12-month calendar and jump into any day.
+- See both 2026 and 2027 in full 12-month calendars and jump into any day.
 - Organize monthly plans, daily tasks, and upcoming events.
 - Track habits, routines, goals, and projects.
 - Keep daily notes and see progress at a glance.
@@ -37,6 +37,8 @@ Planner data is stored in browser LocalStorage on this device. It remains availa
 
 - `⌘ K` / `Ctrl K` — focus planner search
 - `N` — add a task
+
+The calendar opens on today's date in India Standard Time when the date is in 2026 or 2027.
 
 ## Built with
 
