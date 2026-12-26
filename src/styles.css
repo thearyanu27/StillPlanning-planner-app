@@ -32,3 +32,8 @@
 .app .habit-legend i{background:#a9d3b3}
 .app .goal-type{background:#9acb9e22}
 .app .theme-choice.active{border-color:#789c7d;background:#a9d3b31a}
+.year-switcher{display:inline-flex;gap:3px;align-items:center;padding:3px;border:1px solid var(--border);border-radius:9px;background:var(--panel)}
+.year-switcher button{border:0;background:transparent;color:var(--muted);font-size:9px;padding:6px 10px;border-radius:6px}
+.year-switcher button.selected{background:rgba(161,207,171,.16);color:var(--accent);font-weight:600}
+.year-switcher.compact{border:0;background:transparent;padding:0}
+.year-switcher.compact button{padding:6px 8px}
